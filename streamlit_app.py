@@ -92,7 +92,7 @@ def call_deepseek(prompt):
         "Content-Type": "application/json"
     }
     data = {
-        "model": "deepseek-chat",
+        "model": "deepseek-v4-flash",
         "messages": [
             {"role": "system", "content": "你是一名专业的买方研究员。回答问题时要严谨、基于事实，严格依据提供的资料，不要杜撰信息。对财务数据要进行合理性校验。"},
             {"role": "user", "content": prompt}
